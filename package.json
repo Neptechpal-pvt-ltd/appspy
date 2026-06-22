@@ -1,0 +1,46 @@
+{
+  "name": "appspy",
+  "version": "1.0.0",
+  "description": "App Store & Play Store intelligence CLI — scrape, compare, and export mobile app listings via the MrScraper AI Scraper API.",
+  "license": "MIT",
+  "type": "commonjs",
+  "bin": {
+    "appspy": "dist/index.js"
+  },
+  "main": "dist/index.js",
+  "files": [
+    "dist",
+    "README.md",
+    ".env.example"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "app-store",
+    "play-store",
+    "aso",
+    "scraper",
+    "cli",
+    "mrscraper",
+    "competitor-research",
+    "mobile"
+  ],
+  "scripts": {
+    "build": "tsc && chmod +x dist/index.js",
+    "dev": "ts-node src/index.ts",
+    "start": "node dist/index.js",
+    "clean": "rm -rf dist"
+  },
+  "dependencies": {
+    "cli-table3": "^0.6.5",
+    "commander": "^12.1.0",
+    "dotenv": "^16.4.5",
+    "picocolors": "^1.1.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.7.0"
+  }
+}
